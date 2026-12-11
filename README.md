@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Ana Borja 👋
 
-<!--
-**c-anaborja/c-anaborja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Informática (UCSA) y de Robótica e Inteligencia Artificial (Universidad Americana), en Asunción, Paraguay.
 
-Here are some ideas to get you started:
+## Qué hago
+- Programo en C++
+- Estoy aprendiendo Python, SQL y visión por computadora (OpenCV)
+- Me interesa la tecnología aplicada al deporte y a los datos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiencia
+- Voluntaria en logística y operaciones en ExpoNegocios (2024 a 2026)
+- Soporte protocolar en los Juegos Panamericanos Junior Asunción 2025
+- Voluntaria en el 75° Congreso de la FIFA
+
+## Idiomas
+Español, inglés y portugués
+
+## Contacto
+cristinaanaborja@gmail.com
